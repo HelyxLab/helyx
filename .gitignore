@@ -1,0 +1,17 @@
+# Editor
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Local configuration
+.env
+.env.*
+.wrangler/
