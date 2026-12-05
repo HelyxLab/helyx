@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Helyx is an independent Genesis L1 validator and open-source developer.">
+  <meta name="description" content="Helyx is an independent technology initiative exploring software, data, research and decentralized infrastructure.">
   <meta name="theme-color" content="#080f1e">
-  <title>Helyx | Independent Genesis L1 Validator</title>
+  <title>Helyx | Independent Technology & Research</title>
   <link rel="icon" href="assets/helyx-avatar.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -19,8 +19,8 @@
       </a>
       <nav aria-label="Primary">
         <ul class="nav-list">
-          <li><a href="#validator">Validator</a></li>
           <li><a href="#projects">Projects</a></li>
+          <li><a href="#validator">Validators</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -31,10 +31,12 @@
     <section class="hero" aria-labelledby="identity-title">
       <div class="hero-copy">
         <h1 id="identity-title">Helyx</h1>
-        <p class="hero-lead">Independent Genesis&nbsp;L1 validator<span class="hero-period">.</span></p>
-        <p class="hero-summary">Helyx operates its validator on its own physical infrastructure and builds open-source tools for the Genesis L1 ecosystem.</p>
-        <a class="stake-link" href="https://genesisl1.com/stake.html">Stake with Helyx</a>
-        <p class="staking-note">Select ✦Helyx✦ in the Genesis L1 staking dashboard.</p>
+        <p class="hero-lead">Independent technology<span class="hero-period">.</span></p>
+        <p class="hero-summary">Helyx builds tools to understand complex systems, explores new ideas through research and software, and operates independent infrastructure. Built with curiosity.</p>
+        <div class="hero-actions">
+          <a class="stake-link" href="#projects">Explore projects</a>
+          <a class="secondary-link" href="#validator">Validator infrastructure</a>
+        </div>
       </div>
       <div class="hero-art">
         <div class="hero-emblem">
@@ -43,40 +45,77 @@
       </div>
     </section>
 
+    <section class="section-row" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <ul class="project-list section-content">
+        <li>
+          <span class="project-area">Consensus intelligence</span>
+          <h3><a href="https://phaseflow.helyxlab.workers.dev/">Helyx Phaseflow</a></h3>
+          <p>An open-source consensus observatory for live observation, recording, replay, historical investigations and scientific and educational reports.</p>
+          <p class="project-links"><a href="https://github.com/HelyxLab/phaseflow">Source code</a> · <a href="https://github.com/HelyxLab/phaseflow/tree/main/docs/case-studies">Case studies</a></p>
+        </li>
+        <li>
+          <span class="project-area">Market intelligence · Experimental</span>
+          <h3><a href="https://bitcoin.helyxlab.workers.dev/">Bitcoin Cycle Monitor</a></h3>
+          <p>An experimental market observatory for exploring Bitcoin price history, technical indicators and market behavior. For research and education, not price predictions.</p>
+        </li>
+        <li>
+          <span class="project-area">Decentralized identity</span>
+          <h3><a href="https://helyxnames.helyxlab.workers.dev">Helyx Names</a></h3>
+          <p>An on-chain naming service that maps human-readable <code>.gl1</code> names to EVM addresses.</p>
+        </li>
+        <li>
+          <span class="project-area">Blockchain exploration</span>
+          <h3><a href="https://genesisocean.helyxlab.workers.dev/#universe">Genesis Ocean</a></h3>
+          <p>An independent visual explorer for the Genesis L1 ecosystem.</p>
+        </li>
+      </ul>
+    </section>
+
     <section class="section-row" id="validator" aria-labelledby="validator-title">
-      <h2 id="validator-title">Validator</h2>
-      <div class="section-content">
-        <dl class="validator-details">
-          <div>
-            <dt>Moniker</dt>
-            <dd class="moniker">✦Helyx✦</dd>
+      <h2 id="validator-title">Validators</h2>
+      <div class="section-content validator-list">
+        <article aria-labelledby="genesis-title">
+          <h3 id="genesis-title">Genesis L1</h3>
+          <dl class="validator-details">
+            <div>
+              <dt>Moniker</dt>
+              <dd class="moniker">✦Helyx✦</dd>
+            </div>
+            <div>
+              <dt>Operator address</dt>
+              <dd><code>genesisvaloper1tzqmp8ed3e6rgqrfscekg87pe5hd90n0ax4ghd</code></dd>
+            </div>
+          </dl>
+          <div class="validator-links">
+            <a href="https://gl1x.com/validator/genesisvaloper1tzqmp8ed3e6rgqrfscekg87pe5hd90n0ax4ghd">View on GL1X Explorer</a>
+            <a href="https://genesisl1.com/stake.html">Staking dashboard</a>
           </div>
-          <div>
-            <dt>Operator address</dt>
-            <dd><code>genesisvaloper1tzqmp8ed3e6rgqrfscekg87pe5hd90n0ax4ghd</code></dd>
+        </article>
+        <article aria-labelledby="bitsong-title">
+          <h3 id="bitsong-title">BitSong</h3>
+          <dl class="validator-details">
+            <div>
+              <dt>Moniker</dt>
+              <dd class="moniker">✦Helyx✦</dd>
+            </div>
+            <div>
+              <dt>Operator address</dt>
+              <dd><code>bitsongvaloper1ynj2u9x0pgq6gx38pllwrg7948l9yp9lr05zc4</code></dd>
+            </div>
+          </dl>
+          <div class="validator-links">
+            <a href="https://explorer.anode.team/main/bitsong/validators/bitsongvaloper1ynj2u9x0pgq6gx38pllwrg7948l9yp9lr05zc4/">View on ANODE Explorer</a>
+            <a href="https://app.bitsong.io/">BitSong App</a>
           </div>
-        </dl>
-        <a href="https://gl1x.com/validator/genesisvaloper1tzqmp8ed3e6rgqrfscekg87pe5hd90n0ax4ghd">View on GL1X Explorer</a>
+        </article>
+        <p class="staking-note">Verify the operator address before delegating. Staking involves risk.</p>
       </div>
     </section>
 
     <section class="section-row" id="infrastructure" aria-labelledby="infrastructure-title">
       <h2 id="infrastructure-title">Infrastructure</h2>
-      <p class="section-content">Helyx self-hosts its validator on premises, owns and maintains the hardware, and makes its own operational decisions.</p>
-    </section>
-
-    <section class="section-row" id="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title">Projects</h2>
-      <ul class="project-list section-content">
-        <li>
-          <h3><a href="https://genesisocean.helyxlab.workers.dev/#universe">Genesis Ocean</a></h3>
-          <p>An independent visual explorer for the Genesis L1 ecosystem.</p>
-        </li>
-        <li>
-          <h3><a href="https://helyxnames.helyxlab.workers.dev">Helyx Names</a></h3>
-          <p>An on-chain naming service that maps human-readable <code>.gl1</code> names to EVM addresses.</p>
-        </li>
-      </ul>
+      <p class="section-content">Helyx self-hosts its validators on physical infrastructure, owns and maintains the hardware, and makes independent operational decisions.</p>
     </section>
 
     <section class="section-row" id="contact" aria-labelledby="contact-title">

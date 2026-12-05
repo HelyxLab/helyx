@@ -1,6 +1,6 @@
 # Helyx
 
-Official institutional website of Helyx, an independent Genesis L1 validator and open-source developer.
+Official institutional website of Helyx, an independent technology initiative focused on software, research, data and infrastructure.
 
 ## Website
 
@@ -8,8 +8,15 @@ https://helyx.helyxlab.workers.dev
 
 ## Projects
 
-- Genesis Ocean
-- Helyx Names
+- Helyx Phaseflow — consensus intelligence
+- Bitcoin Cycle Monitor — experimental market intelligence
+- Helyx Names — decentralized identity
+- Genesis Ocean — blockchain exploration
+
+## Validator infrastructure
+
+- Genesis L1
+- BitSong
 
 ## Architecture
 
