@@ -1,43 +1,28 @@
-# Helyx
+# HelyxLab
 
-Official institutional website of Helyx, an independent technology initiative focused on software, research, data and infrastructure.
+**Independent Technology & Research**
 
-## Website
+HelyxLab builds tools for understanding complex systems, conducts independent research, and explores software, data visualization, and decentralized infrastructure. **Helyx** remains the validator brand on Genesis L1 and BitSong.
 
-https://helyx.helyxlab.workers.dev
+[Institutional website](https://helyx.helyxlab.workers.dev/)
 
-## Projects
+## What this repository contains
 
-- Helyx Phaseflow — consensus intelligence
-- Bitcoin Cycle Monitor — experimental market intelligence
-- Helyx Names — decentralized identity
-- Genesis Ocean — blockchain exploration
+A static institutional website written in HTML and CSS. It lists HelyxLab initiatives and links to the separate projects. It does not contain their source code or any validator operations, credentials, infrastructure configuration, or wallet software.
 
-## Validator infrastructure
-
-- Genesis L1
-- BitSong
-
-## Architecture
-
-- Plain HTML and CSS
-- No JavaScript
-- No dependencies
-- No backend
-- No build process
+| Project | Focus |
+| --- | --- |
+| [Phaseflow](https://phaseflow.helyxlab.workers.dev/) | Consensus observation, replay, and historical investigation |
+| [Genesis Ocean](https://genesisocean.helyxlab.workers.dev/) | Visual exploration of the Genesis L1 ecosystem |
+| [Helyx Names](https://helyxnames.helyxlab.workers.dev/) | Human-readable `.gl1` names on Genesis L1 |
+| [Bitcoin Cycle Monitor](https://bitcoin.helyxlab.workers.dev/) | Experimental market observatory for research and education |
 
 ## Local development
 
-Run:
+No build step, backend, package dependencies, or account is required. Run `python3 -m http.server 8080 --bind 127.0.0.1` from a local copy and open `http://127.0.0.1:8080/`. This preview does not emulate Cloudflare's `_redirects` handling.
 
-python3 -m http.server 8080
+Production uses Cloudflare Workers Static Assets. Stage only the reviewed static site files, not the checkout or `.git`. Keep the existing domain and URL handling. The exact-path rule in `_redirects` serves the official Google Search Console file without changing other routes.
 
-Open http://localhost:8080 in your browser.
+## License and brand assets
 
-## Deployment
-
-Cloudflare Workers Static Assets.
-
-## Copyright
-
-Copyright (c) 2026 Helyx. All rights reserved.
+The first-party HTML, CSS, static configuration and repository documentation are available under the [MIT License](LICENSE). The Helyx and HelyxLab names and marks, `assets/helyx-avatar.svg`, the social-preview artwork under `assets/social/`, product imagery, and third-party material are not granted under that license. Separate projects retain their own licensing. Reuse of the code does not imply endorsement or permission to use any brand assets.
