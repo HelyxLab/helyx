@@ -26,6 +26,26 @@
   <meta name="twitter:description" content="Independent technology, research and open-source work in software, data visualization and decentralized infrastructure.">
   <meta name="twitter:image" content="https://helyx.helyxlab.workers.dev/assets/social/helyxlab-og.jpg">
   <meta name="twitter:image:alt" content="HelyxLab’s cyan orbit and gold sun above screenshots of Genesis Ocean, Phaseflow Replay and Helyx Names.">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://helyx.helyxlab.workers.dev/#organization",
+          "name": "HelyxLab",
+          "url": "https://helyx.helyxlab.workers.dev/",
+          "founder": {"@id": "https://lucas.helyxlab.workers.dev/#person"}
+        },
+        {
+          "@type": "Person",
+          "@id": "https://lucas.helyxlab.workers.dev/#person",
+          "name": "Lucas Salles",
+          "url": "https://lucas.helyxlab.workers.dev/"
+        }
+      ]
+    }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -46,7 +66,7 @@
   </header>
 
   <main class="container" id="main" tabindex="-1">
-    <section class="hero" aria-labelledby="identity-title">
+    <section class="hero" id="about-title" aria-labelledby="identity-title">
       <div class="hero-copy">
         <h1 id="identity-title">HelyxLab</h1>
         <p class="hero-lead">Independent Technology &amp; Research<span class="hero-period">.</span></p>
@@ -64,7 +84,7 @@
     </section>
 
     <section class="section-row" id="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title">Projects</h2>
+      <h2 id="projects-title"><span id="initiatives-title">Projects</span></h2>
       <ul class="project-list section-content">
         <li>
           <span class="project-area">Consensus intelligence</span>
@@ -133,11 +153,11 @@
 
     <section class="section-row" id="infrastructure" aria-labelledby="infrastructure-title">
       <h2 id="infrastructure-title">Infrastructure</h2>
-      <p class="section-content">Helyx self-hosts its validators on physical infrastructure, owns and maintains the hardware, and makes independent operational decisions.</p>
+      <p class="section-content">Helyx self-hosts its validators on physical infrastructure, owns and maintains the hardware, and makes independent operational decisions. Helyx invests in ongoing maintenance and tools that help people use Genesis L1.</p>
     </section>
 
     <section class="section-row" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contact</h2>
+      <h2 id="contact-title"><span id="social-title">Contact</span></h2>
       <ul class="contact-list section-content">
         <li><a href="https://t.me/HelyxLab"><svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="M21.6 3.1 2.7 10.4c-1.3.5-1.3 1.2-.2 1.5l4.8 1.5 11.2-7.1c.5-.3 1-.1.6.3L10 14.8l-.4 4.9c.6 0 .9-.3 1.2-.6l2.3-2.2 4.8 3.5c.9.5 1.6.2 1.8-.9l3.2-15.1c.3-1.3-.5-1.8-1.3-1.3Z"/>
@@ -153,7 +173,10 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container">© 2026 HelyxLab.</div>
+    <div class="container footer-details">
+      <span class="lab-signature">© 2026 HelyxLab</span>
+      <span>Founded by <a href="https://lucas.helyxlab.workers.dev/">Lucas Salles</a></span>
+    </div>
   </footer>
 </body>
 </html>
