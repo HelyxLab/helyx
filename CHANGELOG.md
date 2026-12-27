@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.0.2
+
+- Remove the founder portfolio link from the footer and structured data while retaining the founder name and organization relationship.
+- Temporarily remove the Instagram link and icon from Contact.
+- Preserve all other navigation, visual styling, assets, search and social metadata.
+
 ## v1.0.1
 
 - Add the official Instagram link and an inline SVG icon to the Contact section.
